@@ -1,6 +1,5 @@
 import pypandoc
 
-readme_content = """
 # 🤖 Jarvis AI Voice Assistant
 
 Jarvis is a Python-based intelligent voice assistant capable of recognizing voice commands, performing tasks like opening websites, playing music, and answering questions using offline knowledge or OpenAI integration.
